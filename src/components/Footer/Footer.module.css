@@ -1,0 +1,36 @@
+.footer {
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  padding: 2rem 1.5rem;
+}
+
+.inner {
+  max-width: 72rem;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.copy {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.link {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: var(--accent);
+}
